@@ -1,0 +1,6 @@
+node_modules/
+.env
+api/public/images/*
+!api/public/images/person/
+!api/public/images/like.png
+!api/public/images/heart.png
